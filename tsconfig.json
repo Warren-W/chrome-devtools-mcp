@@ -21,7 +21,9 @@
     "noFallthroughCasesInSwitch": true,
     "incremental": true,
     "allowJs": true,
-    "useUnknownInCatchVariables": false
+    "useUnknownInCatchVariables": false,
+    "declaration": true,
+    "declarationMap": true
   },
   "include": [
     "src/**/*.ts",
